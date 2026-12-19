@@ -1,0 +1,51 @@
+body {
+    background-color: lightgray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.face {
+    width: 450px;
+    height: 450px;
+    background-color: yellow;
+    border: 2px solid black;
+    border-radius: 50%;
+    position: relative;
+}
+
+.eyes {
+    display: flex;
+    justify-content: center;
+    gap: 65px;
+    margin-top: 140px;
+}
+
+.eye {
+    width: 95px;
+    height: 60px;
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pupil {
+    width: 35px;
+    height: 35px;
+    background-color: black;
+    border-radius: 50%;
+}
+
+.mouth {
+    width: 245px;
+    height: 75px;
+    background-color: red;
+    border: 2px solid black;
+    border-radius: 0 0 50% 50%;
+    margin: 90px auto 0;
+}
